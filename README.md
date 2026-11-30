@@ -27,8 +27,8 @@
 
 **Team name:** 4 Loops  
 **Project:** maitri — Android personal-safety and community-response application  
-**Repository:** [ayankrmondal2003-rgb/Maitri-app](https://github.com/ayankrmondal2003-rgb/Maitri-app)  
-**GitHub maintainer:** [@ayankrmondal2003-rgb](https://github.com/ayankrmondal2003-rgb)
+**Repository:** [arpanbiswas04-coder/maitri_](https://github.com/arpbiswas04-coder/maitri_.git)  
+**GitHub maintainer:** [arpanbiswas04-coder](https://github.com/arpanbiswas04-coder)
 
 Team member names and individual responsibilities have not been listed here because they have not been provided. Add them once approved by the team.
 
